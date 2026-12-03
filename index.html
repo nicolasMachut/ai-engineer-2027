@@ -213,7 +213,7 @@ const CERTS = {
  },
  cca:{
   name:"Claude Certified Architect – Foundations (Anthropic)",
-  facts:"Official: multiple choice and scenario-based multiple response, 120 minutes, closed book, pass 720/1000, USD 125 (since 30 June 2026), Pearson VUE online or test centre, Credly badge valid 12 months with free renewal, retakes paid. Part of a family of four (Associate, Developer Foundations, Architect Foundations, Architect Professional). Unofficial (third-party guides, to confirm with the official exam guide): about 60 questions; domains agentic architecture and orchestration (largest, ~27%), Claude Code configuration and workflows (~20%), prompt engineering and structured output (~20%), tool and MCP integration, context management. Key idea often tested: programmatic enforcement over prompt-based enforcement.",
+  facts:"Official: multiple choice and scenario-based multiple response, 120 minutes, closed book, pass 720/1000, USD 125 (since 30 June 2026), Pearson VUE online or test centre, Credly badge valid 12 months with free renewal, retakes paid. Part of a family of four (Associate, Developer Foundations, Architect Foundations, Architect Professional). Unofficial (third-party guides, to confirm with the official exam guide): about 60 questions; domains agentic architecture and orchestration (largest, ~27%), Claude Code configuration and workflows (~20%), prompt engineering and structured output (~20%), tool and MCP integration, context management. Key idea often tested: programmatic enforcement over prompt-based enforcement. Third-party guides (Nov 2026, not yet in the official FAQ on 3 Dec 2026) report a fifth exam, Developer Professional (USD 175), and refreshed exam content from 7 December 2026.",
   access:"Reserved to employees of Claude Partner Network organisations; registration requires an email on a recognised company domain (personal emails rejected). Joining the network is free (form on claude.com/partners). The route for a one-person company is not officially documented; some solo consultants report being accepted. Select tier and above: 50% off the exam.",
   steps:[
    {id:"k1", t:"Check the official eligibility on claude.com/partners (Partner Network, services track) for a one-person consultancy."},
@@ -304,6 +304,7 @@ const MARKET = {
   ["Security, guardrails, governance", "frequent in finance", "NeMo Guardrails, content safety, audit, approval workflows.", "m11, m13"]
  ],
  trends:[
+  "AI is spreading beyond tech: 7.2% of US job postings mention AI (3.6% a year earlier), and about two-thirds of the job titles now involving AI sit outside traditional tech occupations (Indeed Hiring Lab, 18 Nov 2026). UK: 38% of tech hiring managers pay a premium for generative AI skills (Robert Half, 25 Nov 2026).",
   "Context engineering is replacing prompt engineering in US postings: 9 mentions in 2024, 703 in 2025; agentic AI 151 to 16,541; LangGraph 194 to 4,294 (Stanford AI Index 2026, Lightcast data).",
   "Forward Deployed Engineer is the breakout AI job title of 2026 (recruiter data shows postings multiplied several times; treat exact multiples with caution): engineers who sit with customers, scope AI use cases and ship them to production. OpenAI, Anthropic, Databricks, Palantir and Mistral (Paris, sovereign institutions) all hire for it. It rewards exactly your mix: senior engineering + client-facing consulting.",
   "US software-dev postings are up about 15% since early 2025 while total postings fell; 71% of the increase comes from senior roles and 37% from jobs with AI in the title (Indeed Hiring Lab, July 2026). AI engineer is #1 on LinkedIn Jobs on the Rise 2026 (US).",
@@ -320,6 +321,7 @@ const MARKET = {
   "Tools seen in Swiss postings: LangChain, Langfuse, NeMo Guardrails, Spring AI, Azure AI services; fine-tuning occasionally requested.",
   "Zurich roles often require German + English; Geneva and Lausanne are more often French + English.",
   "Michael Page Salary Report 2027 (Nov 2026): AI Engineer CHF 95k-150k base, ML Engineer 90k-145k, Java/.NET dev 90k-150k, Solution Architect 140k-190k. AI salaries rising while the rest is flat; employers also weigh communication, stakeholder management and local experience.",
+  "Market under pressure (Adecco/UZH index, Netzwoche 30 Nov 2026): ICT openings -14% in a year while ICT job seekers +21%; around Lake Geneva the software-developer shortage index fell by 30% or more and IT unemployment reached 6.54% (June 2026) against 3.80% nationally. Eastern Switzerland still lacks developers.",
   "Caution: ICT unemployment rose in 2026 and IT graduate unemployment doubled. The premium goes to AI + architecture/lead profiles, not to the title alone.",
   "Freelance option from the French Alps: invoice Swiss clients through your own company, remote with occasional on-site days (check VAT and social security with your accountant)."
  ],
@@ -335,13 +337,13 @@ const MARKET = {
   "Sovereign AI: Mistral partners with the Ministry of the Armed Forces, Sopra Steria and Orange Cyberdefense; public sector and defence clients ask for EU-hosted models. Keep one Mistral/open-weight option in your projects."
  ],
  shifts:[
-  ["Protocols","MCP (spec 2026-07-28, stateless) for agent↔tools, A2A v1.0 for agent↔agent, Agent Skills as an open standard adopted by most coding agents; MCP, AGENTS.md and Skills now under the Linux Foundation's Agentic AI Foundation."],
+  ["Protocols","MCP (spec 2026-07-28, stateless) for agent↔tools, A2A v1.0 for agent↔agent, Agent Skills as an open standard adopted by most coding agents (Skills over MCP in beta since Oct 2026, next MCP spec planned for early 2027); MCP, AGENTS.md and Skills now under the Linux Foundation's Agentic AI Foundation."],
   ["Coding agents","Claude Code, Codex, Cursor: agents write a large share of code. Value moves to specs, CLAUDE.md/AGENTS.md, hooks, review, tests and security of the agent itself."],
   ["Context engineering","Compaction, context editing, memory, tool search, programmatic tool calling, prompt caching: managing the context window is now a core skill."],
   ["Evals and observability","Evals merge with runtime guardrails; OpenTelemetry GenAI conventions (still in development) become the tracing standard; Anthropic's API emits OTel spans."],
   ["Security","OWASP Top 10 for LLM Applications 2026 (August 2026) and OWASP Top 10 for Agentic Applications; prompt injection still number one."],
-  ["Regulation","EU AI Omnibus in force 27 July 2026: high-risk obligations delayed to Dec 2027 / Aug 2028; transparency duties from Aug 2026."],
-  ["Models","Frontier models with 1M context, adaptive thinking and effort control; sampling parameters disappear from APIs; small and open-weight models for routing, privacy and cost."]
+  ["Regulation","EU AI Omnibus in force 27 July 2026: high-risk obligations delayed to Dec 2027 / Aug 2028; transparency duties from Aug 2026 (marking grace period ended 2 Dec 2026). First harmonised standard EN 18286 (AI quality management) cited in the Official Journal in Oct 2026."],
+  ["Models","Frontier models with 1M context, adaptive thinking and effort control; sampling parameters disappear from APIs; Claude Fable 5.2 (Nov 2026) at the top, Sonnet 4.5 retired 30 Nov 2026, Opus 4.5 on 22 Jan 2027; small and open-weight models for routing, privacy and cost."]
  ],
  cv:[
   "One flagship repo with an eval suite and published numbers beats ten tutorial clones.",
@@ -360,6 +362,12 @@ const MARKET = {
  ],
  mapping:"This track covers every domain of the AWS AIP-C01 exam (via Spring AI instead of only AWS SDKs) and most of AI-103's generative and agentic part. Gaps to fill with official prep if you choose a certification: AWS service names and Bedrock specifics (≈20 h), or Azure Foundry, vision and speech services (≈25 h).",
  sources:[
+  ["Indeed Hiring Lab: there is no AI jobpocalypse (18 Nov 2026)","https://hiringlab.indeed.com/2026/11/18/there-is-no-ai-jobpocalypse/"],
+  ["Netzwoche: Swiss IT labour market under pressure (30 Nov 2026)","https://www.netzwoche.ch/news/2026-11-30/schweizer-it-arbeitsmarkt-bleibt-unter-druck"],
+  ["Robert Half UK: gen AI skills push tech salaries (25 Nov 2026)","https://pressreleases.responsesource.com/news/107796/specialised-gen-ai-skills-push-tech-and-it-salaries-beyond/"],
+  ["Claude Platform release notes","https://platform.claude.com/docs/en/release-notes/overview"],
+  ["European Commission: first harmonised standard for the AI Act (Oct 2026)","https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal"],
+  ["AWS: AgentCore cost visibility and cheaper evaluations (Dec 2026)","https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/"],
   ["Apec: Q4 2026 cadre hiring barometer (17 Nov 2026)","https://www.apec.fr/tendances-emploi-cadre/recrutement-et-pratiques-rh/recrutement-de-cadres-l-attentisme-gagne-de-plus-en-plus-d-entreprises.html"],
   ["Le Monde Informatique: Malt Tech Trends 2026, agentic skills demand +60% (Apr 2026)","https://www.lemondeinformatique.fr/applications-developpement/2026-04-16-la-demande-en-competence-agentique-bondit-de-60-en-france"],
   ["Indeed Hiring Lab: AI and job postings, from destruction to creation (Jul 2026)","https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/"],
@@ -372,6 +380,7 @@ const MARKET = {
   ["White & Case: EU AI Omnibus enters into force","https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"],
   ["OWASP Top 10 for LLM Applications 2026","https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/"],
   ["MCP spec 2026-07-28 announcement","https://blog.modelcontextprotocol.io/posts/2026-07-28/"],
+  ["Spring AI 2.1 GA (20 Nov 2026)","https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now/"],
   ["Spring AI 2.0 GA","https://spring.io/blog/2026/06/12/spring-ai-2-0-0-GA-available-now/"],
   ["Paraform: forward deployed engineer demand","https://www.paraform.com/blog/forward-deployed-engineer-demand-quadrupled"],
   ["Fortune: forward deployed engineers, fast-growing six-figure job (Sept 2026)","https://fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/"],
@@ -468,14 +477,14 @@ quiz:[
 {q:"What does preference training (RLHF / constitutional) mainly add?", o:["New factual knowledge","Faster inference","Behaviour aligned with what is judged helpful, honest and harmless","A larger context window"], a:2, w:"Knowledge comes from pre-training; preference training shapes behaviour."},
 {q:"More thinking (higher effort) generally:", o:["Reduces cost","Improves hard reasoning at the price of more tokens and latency","Removes hallucinations completely","Is only for images"], a:1, w:"More test-time compute helps on hard problems but costs more and is slower."}
 ],
-resources:[{t:"Karpathy, Deep Dive into LLMs : transcription française illustrée (PDF)",u:"https://lapasserelle.com/documents/comment_fonctionnent_les_LLM.pdf",k:"doc",l:"fr",y:"2025-10"},{t:"Science Étonnante : Les 4 étapes pour entraîner un LLM (vidéo, 40 min)",u:"https://www.youtube.com/results?search_query=Science+%C3%A9tonnante+les+4+%C3%A9tapes+pour+entrainer+un+LLM",k:"video",l:"fr",y:"2025-04"},{t:"Hugging Face LLM Course, version française",u:"https://huggingface.co/learn/llm-course/fr/chapter1/1",k:"course",l:"fr"},
+resources:[{t:"Science Étonnante : Les 4 étapes pour entraîner un LLM (vidéo, 40 min)",u:"https://www.youtube.com/results?search_query=Science+%C3%A9tonnante+les+4+%C3%A9tapes+pour+entrainer+un+LLM",k:"video",l:"fr",y:"2025-04"},{t:"Hugging Face LLM Course, version française",u:"https://huggingface.co/learn/llm-course/fr/chapter1/1",k:"course",l:"fr"},
 {k:"video", y:"2025-02", t:"Andrej Karpathy: Deep Dive into LLMs like ChatGPT (3h30, watch the chapters listed in the exercise)", u:"https://www.youtube.com/watch?v=7xTGNNLPyMI"},
 {k:"video", y:"2026-09", t:"Sebastian Raschka (ACM): From Conventional LLMs to Reasoning Models to Agents (1h)", u:"https://www.youtube.com/watch?v=yFW1pXa41mk"},
 {k:"video", y:"2024-04", t:"3Blue1Brown: But what is a GPT? Visual intro to transformers", u:"https://www.youtube.com/watch?v=wjZofJX0v4M"},
 {k:"video", y:"2024-04", t:"3Blue1Brown: Attention in transformers, step-by-step", u:"https://www.youtube.com/watch?v=eMlx5fFNoYc"},
 {k:"video", y:"2023-11", t:"Optional classic: Andrej Karpathy, Intro to Large Language Models (1h). Good mental model, but predates reasoning models and agents", u:"https://www.youtube.com/watch?v=zjkBMFhNj_g"},
-{k:"doc", t:"Anthropic: Claude models overview", u:"https://docs.claude.com/en/docs/about-claude/models/overview"},
-{k:"doc", t:"Anthropic: Token counting", u:"https://docs.claude.com/en/docs/build-with-claude/token-counting"}
+{k:"doc", t:"Anthropic: Claude models overview", u:"https://platform.claude.com/docs/en/models/overview"},
+{k:"doc", t:"Anthropic: Token counting", u:"https://platform.claude.com/docs/en/build-with-claude/token-counting"}
 ],
 coach:[
 "Recruiters cannot test your maths. They test whether you explain clearly. Practise the 2-minute explanation until it is effortless.",
@@ -541,7 +550,7 @@ quiz:[
 {q:"You changed 3 things in a prompt and results improved. What is wrong?", o:["Nothing","You don't know which change helped, and you have no measurement","Prompts can't be improved","You should have used French"], a:1, w:"Change one variable at a time and measure on a fixed test set."}
 ],
 resources:[
-{k:"doc", t:"Anthropic: Prompt engineering overview", u:"https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview"},
+{k:"doc", t:"Anthropic: Prompt engineering overview", u:"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview"},
 {k:"course", t:"Claude Academy: free official courses with completion badges", u:"https://academy.claude.com/courses"},
 {k:"course", t:"Claude Academy (free official courses)", u:"https://academy.claude.com"},
 {k:"video", y:"2025-02", t:"Andrej Karpathy: How I use LLMs", u:"https://www.youtube.com/watch?v=EWvNQjAaOHw"},
@@ -606,12 +615,12 @@ quiz:[
 {q:"Why might a French bank require Claude via a cloud provider?", o:["It is always cheaper","Contractual, security and EU data-residency requirements","Better accuracy","Anthropic is unavailable in France"], a:1, w:"Large enterprises buy through their existing cloud contracts and compliance frameworks."}
 ],
 resources:[
-{k:"doc", t:"Anthropic API: Messages and getting started", u:"https://docs.claude.com/en/api/messages"},
-{k:"doc", t:"Tool use overview", u:"https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview"},
-{k:"doc", t:"Prompt caching", u:"https://docs.claude.com/en/docs/build-with-claude/prompt-caching"},
-{k:"doc", t:"Batch processing", u:"https://docs.claude.com/en/docs/build-with-claude/batch-processing"},
-{k:"doc", t:"Citations", u:"https://docs.claude.com/en/docs/build-with-claude/citations"},
-{k:"doc", t:"Pricing", u:"https://docs.claude.com/en/docs/about-claude/pricing"},
+{k:"doc", t:"Anthropic API: Messages and getting started", u:"https://platform.claude.com/docs/en/api/messages"},
+{k:"doc", t:"Tool use overview", u:"https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview"},
+{k:"doc", t:"Prompt caching", u:"https://platform.claude.com/docs/en/build-with-claude/prompt-caching"},
+{k:"doc", t:"Batch processing", u:"https://platform.claude.com/docs/en/build-with-claude/batch-processing"},
+{k:"doc", t:"Citations", u:"https://platform.claude.com/docs/en/build-with-claude/citations"},
+{k:"doc", t:"Pricing", u:"https://platform.claude.com/docs/en/about-claude/pricing"},
 {k:"course", t:"Claude Academy: building with the Claude API", u:"https://academy.claude.com"}
 ],
 coach:[
@@ -988,7 +997,7 @@ takeaways:["Your Java design skills transfer; the idioms and the tooling do not,
 exercises:[
  {t:"Python katas for a Java developer", d:"Solve 30 short katas with pytest: comprehensions, generators, context managers, decorators, dataclasses, Protocols, pattern matching, itertools. For each, note the Java equivalent and what is more idiomatic in Python.", h:6},
  {t:"Project skeleton with the 2026 toolchain", d:"Create a uv project with ruff, pyright in strict mode, pytest, pre-commit and a GitHub Actions workflow. Reuse it as the template for every Python repo in the track.", h:3, u:[{t:"uv documentation",u:"https://docs.astral.sh/uv/"},{t:"Ruff documentation",u:"https://docs.astral.sh/ruff/"}]},
- {t:"Async extraction service", d:"Rebuild the lease extractor as a FastAPI service: async Anthropic SDK client, Pydantic models for the structured output, retries and timeouts, streaming endpoint, pytest with mocked LLM calls. Compare with your Java version in a short ADR.", h:8, u:[{t:"FastAPI documentation",u:"https://fastapi.tiangolo.com/"},{t:"Anthropic Python SDK (GitHub)",u:"https://github.com/anthropics/anthropic-sdk-python"},{t:"Pydantic documentation",u:"https://docs.pydantic.dev/latest/"}]},
+ {t:"Async extraction service", d:"Rebuild the lease extractor as a FastAPI service: async Anthropic SDK client, Pydantic models for the structured output, retries and timeouts, streaming endpoint, pytest with mocked LLM calls. Compare with your Java version in a short ADR.", h:8, u:[{t:"FastAPI documentation",u:"https://fastapi.tiangolo.com/"},{t:"Anthropic Python SDK (GitHub)",u:"https://github.com/anthropics/anthropic-sdk-python"},{t:"Pydantic documentation",u:"https://pydantic.dev/docs/validation/latest/get-started/"}]},
  {t:"Stateful agent with LangGraph", d:"Build the rent-indexation agent in Python with LangGraph: typed state, tools (read lease, fetch index, compute rent, draft letter), retry on tool failure, an interrupt for human approval before sending, and a checkpointer so a run can resume.", h:8, u:[{t:"LangGraph (GitHub, docs linked from the README)",u:"https://github.com/langchain-ai/langgraph"}]},
  {t:"Eval suite and tracing", d:"Add a versioned eval dataset (30 cases), exact-match graders plus one LLM-as-judge grader, a score per run in CI with a failing threshold, and Langfuse or OpenTelemetry traces. Publish the results table in the README.", h:4},
  {t:"Container and deploy", d:"Package the service with a slim Docker image (uv in a multi-stage build), add a health check, and deploy it (Kubernetes from module 12 or a managed container service).", h:3},
@@ -1007,10 +1016,10 @@ resources:[{t:"Le tutoriel Python officiel, en français",u:"https://docs.python
  {k:"doc",t:"The Python Tutorial (official)",u:"https://docs.python.org/3/tutorial/"},
  {k:"doc",t:"uv: Python package and project manager",u:"https://docs.astral.sh/uv/"},
  {k:"doc",t:"FastAPI documentation",u:"https://fastapi.tiangolo.com/"},
- {k:"doc",t:"Pydantic documentation",u:"https://docs.pydantic.dev/latest/"},
+ {k:"doc",t:"Pydantic documentation",u:"https://pydantic.dev/docs/validation/latest/get-started/"},
  {k:"doc",t:"Anthropic Python SDK (GitHub)",u:"https://github.com/anthropics/anthropic-sdk-python"},
  {k:"doc",t:"LangGraph (GitHub)",u:"https://github.com/langchain-ai/langgraph"},
- {k:"doc",t:"Pydantic AI (agent framework)",u:"https://ai.pydantic.dev/"},
+ {k:"doc",t:"Pydantic AI (agent framework)",u:"https://pydantic.dev/docs/ai/overview/"},
  {k:"course",t:"Python Institute: PCAP-31-04 certification",u:"https://pythoninstitute.org/certification/pcap-certification-associate/"},
  {k:"course",t:"Hugging Face Agents Course (Python, free certificate)",u:"https://huggingface.co/learn/agents-course/unit0/introduction"},
  {k:"doc",t:"Real Python: tutorials on asyncio, typing, testing (pick topics, not courses)",u:"https://realpython.com/"},
@@ -1174,7 +1183,7 @@ quiz:[
 {q:"When should the full eval run?", o:["Never","Nightly or before release; a fast subset on each PR","Only when users complain","Once a year"], a:1, w:"Balance speed and safety."}
 ],
 resources:[
-{k:"doc", t:"Anthropic: Define success criteria and build evaluations", u:"https://docs.claude.com/en/docs/test-and-evaluate/develop-tests"},
+{k:"doc", t:"Anthropic: Define success criteria and build evaluations", u:"https://platform.claude.com/docs/en/test-and-evaluate/develop-tests"},
 {k:"doc", t:"promptfoo (open-source eval tool)", u:"https://www.promptfoo.dev"},
 {k:"doc", t:"Langfuse (open-source LLM observability and evals)", u:"https://langfuse.com"},
 {k:"doc", t:"Spring AI: Evaluation testing", u:"https://docs.spring.io/spring-ai/reference/api/testing.html"},
@@ -1238,9 +1247,9 @@ quiz:[
 {q:"Where should tenant permissions be enforced in RAG?", o:["In the system prompt","In retrieval filters before data reaches the model","In the UI only","Nowhere"], a:1, w:"Data access control must be outside the model."},
 {q:"'Unbounded consumption' refers to:", o:["Too many users","Uncontrolled resource and cost usage (loops, abuse)","Long answers","Large documents"], a:1, w:"Limit spend, iterations and rate."}
 ],
-resources:[{t:"ANSSI : Recommandations de sécurité pour un système d'IA générative (PDF)",u:"https://cyber.gouv.fr/sites/default/files/document/Recommandations_de_s%C3%A9curit%C3%A9_pour_un_syst%C3%A8me_d_IA_g%C3%A9n%C3%A9rative.pdf",k:"doc",l:"fr",y:"2024-04"},{t:"ANSSI et BSI : sécurité des assistants de programmation IA",u:"https://cyber.gouv.fr/actualites/lanssi-et-le-bsi-publient-leurs-recommandations-de-securite-concernant-les-assistants-de",k:"doc",l:"fr",y:"2024-10"},
+resources:[{t:"ANSSI : Recommandations de sécurité pour un système d'IA générative (PDF)",u:"https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative",k:"doc",l:"fr",y:"2024-04"},{t:"ANSSI et BSI : sécurité des assistants de programmation IA",u:"https://cyber.gouv.fr/actualites/lanssi-et-le-bsi-publient-leurs-recommandations-de-securite-concernant-les-assistants-de",k:"doc",l:"fr",y:"2024-10"},
 {k:"doc", t:"OWASP Top 10 for LLM Applications / GenAI Security Project", u:"https://genai.owasp.org"},
-{k:"doc", t:"Anthropic: Mitigating jailbreaks and prompt injections", u:"https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks"},
+{k:"doc", t:"Anthropic: Mitigating jailbreaks and prompt injections", u:"https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks"},
 {k:"doc", t:"CNIL: AI recommendations (French data protection authority)", u:"https://www.cnil.fr/fr/intelligence-artificielle"},
 {k:"video", y:"2025-08", t:"Simon Willison: The lethal trifecta, prompt injection and MCP (talk, slides and notes)", u:"https://simonwillison.net/2025/Aug/9/bay-area-ai/"}
 ],
@@ -1305,7 +1314,7 @@ resources:[
 {k:"doc", t:"Spring AI: Observability", u:"https://docs.spring.io/spring-ai/reference/observability/index.html"},
 {k:"doc", t:"OpenTelemetry: GenAI semantic conventions", u:"https://github.com/open-telemetry/semantic-conventions-genai"},
 {k:"doc", t:"Resilience4j", u:"https://resilience4j.readme.io"},
-{k:"doc", t:"Anthropic: Reducing latency", u:"https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-latency"}
+{k:"doc", t:"Anthropic: Reducing latency", u:"https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency"}
 ],
 coach:[
 "Clients fear runaway AI bills. A cost dashboard and a 50% optimisation story are powerful in a pitch.",
@@ -1338,7 +1347,7 @@ theory:`
 </ul>
 <p>Prepare a standard one-page answer per provider, citing official documentation.</p>
 <h4>3. EU AI Act essentials</h4>
-<p>Risk-based regulation: <b>prohibited practices</b> (already banned since February 2025), <b>high-risk systems</b> (e.g. AI used in hiring, credit scoring, critical infrastructure, education) with heavy obligations, <b>transparency duties</b> (users must know they interact with AI; AI-generated content marking), and obligations for general-purpose AI model providers. The AI Omnibus (Regulation (EU) 2026/1744, in force since 27 July 2026) postponed high-risk obligations: Annex III stand-alone systems from 2 December 2027, AI in regulated products (Annex I) from 2 August 2028. GPAI obligations apply since August 2025, prohibitions and AI literacy since February 2025, transparency duties from August 2026 (grace period to 2 December 2026 for marking AI-generated content of systems already on the market). Most business assistants are not high-risk, but you must be able to say why.</p>
+<p>Risk-based regulation: <b>prohibited practices</b> (already banned since February 2025), <b>high-risk systems</b> (e.g. AI used in hiring, credit scoring, critical infrastructure, education) with heavy obligations, <b>transparency duties</b> (users must know they interact with AI; AI-generated content marking), and obligations for general-purpose AI model providers. The AI Omnibus (Regulation (EU) 2026/1744, in force since 27 July 2026) postponed high-risk obligations: Annex III stand-alone systems from 2 December 2027, AI in regulated products (Annex I) from 2 August 2028. GPAI obligations apply since August 2025, prohibitions and AI literacy since February 2025, transparency duties from August 2026 (grace period to 2 December 2026 for marking AI-generated content of systems already on the market). The first harmonised standard, <b>EN 18286</b> (quality management system for providers of high-risk AI, Article 17), was cited in the Official Journal in October 2026: following it gives a presumption of conformity for those requirements, and more standards are expected in 2027. Most business assistants are not high-risk, but you must be able to say why.</p>
 <h4>4. GDPR for AI features</h4>
 <p>Legal basis, purpose limitation, minimisation, retention, data subject rights, impact assessment (DPIA) when risk is high, processor contracts with model providers. The CNIL publishes practical AI guidance in French: use it with French clients.</p>
 <h4>5. The compliance-ready project file</h4>
@@ -1431,9 +1440,9 @@ quiz:[
 {q:"Before promising ROI to a client you should:", o:["Use industry averages only","Measure their baseline and run a pilot on real data","Promise 100% automation","Skip measurement"], a:1, w:"Real data, real numbers."}
 ],
 resources:[
-{k:"doc", t:"Anthropic: PDF support", u:"https://docs.claude.com/en/docs/build-with-claude/pdf-support"},
-{k:"doc", t:"Anthropic: Agent Skills overview", u:"https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview"},
-{k:"doc", t:"Anthropic customer stories (business use cases)", u:"https://www.anthropic.com/customers"},
+{k:"doc", t:"Anthropic: PDF support", u:"https://platform.claude.com/docs/en/build-with-claude/pdf-support"},
+{k:"doc", t:"Anthropic: Agent Skills overview", u:"https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview"},
+{k:"doc", t:"Anthropic customer stories (business use cases)", u:"https://claude.com/customers"},
 {k:"course", t:"Claude Academy: Claude for business users and skills", u:"https://academy.claude.com"}
 ],
 coach:[
@@ -3295,6 +3304,12 @@ function speakBox(m){const el=document.getElementById("spkBox");if(!el)return;ai
 //  theory: html ; res: u (url), k ("video"|"doc"|"course"), l ("fr" optional), y ("YYYY-MM") ; ex/ms: d (text), u (optional url)
 //  after (optional module id): placed right after that module's quiz; otherwise placed next in line ("New" steps come first).
 const GUIDE_UPDATES = [
+ {id:"u-2026-12-claude-models", added:"2026-12-03", after:"m03", type:"theory", t:"Claude models, December 2026: Fable 5.2 and retirements", h:0.4,
+  why:"Claude Sonnet 4.5 was retired on 30 November 2026 and Claude Opus 4.5 retires on 22 January 2027 (Claude Platform release notes). Hard-coded model IDs break in production.",
+  theory:`<h4>Keep model IDs out of the code</h4><p><b>Claude Fable 5.2</b> (<code>claude-fable-5-2</code>, 9 November 2026) is the top of the line for hard coding and long agentic tasks: 8 USD per million input tokens, 40 USD output, a fast mode at twice the price. It is on the Claude API, Bedrock, Google Cloud and Microsoft Foundry. Claude Mythos 5.2 is the same model with fewer safeguards, reserved to verified organisations.</p><p>Retirements: <code>claude-sonnet-4-5</code> returns errors since 30 November 2026 (move to Sonnet 5.5), <code>claude-opus-4-5</code> retires on 22 January 2027 (move to Opus 5.5). Managed Agents are in beta on Amazon Bedrock since 1 December 2026.</p><p><b>Exercise:</b> put the model ID in configuration in all your projects, add a startup check that calls the Models API, and run your eval suite on Sonnet 5.5 versus Fable 5.2: quality, cost per task, latency. Source: <a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">release notes</a>.</p>`},
+ {id:"u-2026-12-agent-cost", added:"2026-12-03", after:"m12", type:"ex", t:"Cost per agent run, visible in your traces", h:2,
+  why:"AWS re:Invent (1 Dec 2026): AgentCore Observability now shows estimated cost per session, trace and span (preview), Bedrock Gateway adds spend limits per user or role (preview), and AgentCore Evaluations became up to 10 times cheaper. Cost control of agents is now a buying criterion.",
+  d:"In your agent service, add the token usage and an estimated cost to every span (model call, tool call), sum them per run and per user, and set an alert when a run exceeds a budget. Write in the README the cost per task before and after one optimisation (caching, smaller model for routing, shorter context).", u:"https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/"},
  {id:"u-2026-11-context-eng", added:"2026-11-26", after:"m07", type:"theory", t:"Context engineering: the 2026 name for what you already do", h:0.6,
   why:"US postings: 'context engineering' went from 9 mentions (2024) to 703 (2025) (Stanford AI Index 2026, Lightcast).",
   theory:`<h4>Context engineering</h4><p>Prompt engineering is about the wording of one message. <b>Context engineering</b> is about everything the model sees at each step of an agent: system prompt, tool definitions, retrieved documents, memory, previous tool results, and what you deliberately leave out. Postings now use the term for agent roles.</p><p>Four levers: <b>select</b> (retrieve only what the step needs), <b>compress</b> (summarise old turns and tool outputs), <b>isolate</b> (sub-agents with their own small context), <b>persist</b> (write state to files or memory instead of keeping it in the window). Measure it: tokens per step, cost per task, and the eval score when you remove a piece of context.</p><p>Interview angle: explain one agent you built, its context budget per step, and one thing you removed that improved the score.</p>`},
@@ -3310,9 +3325,9 @@ const GUIDE_UPDATES = [
  {id:"u-2026-11-mcp-stateless", added:"2026-11-30", after:"m08", type:"theory", t:"MCP 2026-07-28: stateless servers and tighter security", h:0.6,
   why:"MCP is cited in 16% of French generative-AI postings (Free-Work, 256 postings, 30 Nov 2026).",
   theory:`<h4>MCP goes stateless</h4><p>The 2026-07-28 revision of the Model Context Protocol removes protocol sessions: no more <code>Mcp-Session-Id</code> and no initialize handshake. The protocol version and capabilities travel in the <code>_meta</code> of every request, and servers must answer <code>server/discover</code>. Interactions the server used to start (sampling, elicitation) are replaced by a request that returns <code>input_required</code>, and long tasks become an extension.</p><p>Security: clients must validate the <code>iss</code> parameter of the authorization response (RFC 9207), and dynamic client registration is deprecated in favour of Client ID Metadata Documents.</p><p><b>Exercise:</b> make your MCP server stateless (pass any handle you need as a tool argument), then add a per-tool permission check and a test that proves a forbidden tool is refused. Source: <a href="https://modelcontextprotocol.io/specification/2026-07-28/changelog" target="_blank" rel="noopener">official changelog</a>.</p>`},
- {id:"u-2026-11-spring-ai-21", added:"2026-11-30", after:"m05", type:"theory", t:"Spring AI 2.1 milestone: message parts and stateless MCP", h:0.5,
-  why:"Java appears in 12% of French generative-AI postings and Spring AI is almost never named (Free-Work, 30 Nov 2026): the edge is deep mastery, not the framework name.",
-  theory:`<h4>Spring AI 2.1.0-M1</h4><p>Released on 25 September 2026 for Spring Boot 4.2. Responses are now made of typed <b>message parts</b> (TextPart, ReasoningPart, ToolCallPart...), there is a model for the OpenAI Responses API, <code>VectorStore.upsert()</code>, and support for stateless MCP servers.</p><p><b>Exercise:</b> on a branch of Leadrive, read the ReasoningPart and ToolCallPart of one response and log them as a trace. Source: <a href="https://spring.io/blog/2026/09/25/spring-ai-2-1-0-M1-available-now" target="_blank" rel="noopener">Spring blog</a>.</p>`},
+ {id:"u-2026-11-spring-ai-21", added:"2026-11-30", after:"m05", type:"theory", t:"Spring AI 2.1 GA: message parts, sessions, tool confirmation, stateless MCP", h:0.6,
+  why:"Java appears in 12% of French generative-AI postings and Spring AI is almost never named (Free-Work, 30 Nov 2026): the edge is deep mastery, not the framework name. Spring AI 2.1.0 GA shipped on 20 November 2026 (Spring blog).",
+  theory:`<h4>Spring AI 2.1 (GA, 20 November 2026)</h4><p>Requires Spring Boot 4.2 and the MCP Java SDK 2.2. Responses are made of typed <b>message parts</b> (TextPart, ReasoningPart, ToolCallPart, MediaPart...), with an <code>OpenAiResponsesChatModel</code>. A new <b>Session API</b> (SessionService, compaction, recall) replaces <code>ChatMemory</code>, now deprecated for removal in 3.0. <code>@Tool(requiresConfirmation = true)</code> pauses the agent loop until your code returns a <code>ToolCallDecision</code>: human approval built in. MCP servers and clients can use the stateless 2026-07-28 revision (<code>protocol: MODERN</code>). Also <code>VectorStore.upsert()</code> and fixes for 13 CVEs.</p><p><b>Decision models</b> (blog, 26 Nov 2026): a <code>DecisionModel</code> answers yes/no, choice or score questions with a probability, e.g. <code>isYes(0.9)</code>. Small and cheap, it suits guardrails, re-ranking and LLM-as-judge checks; keep a chat model as judge when the check needs reasoning or an explanation.</p><p><b>Exercise:</b> upgrade Leadrive to 2.1, mark one write tool <code>requiresConfirmation</code>, log ReasoningPart and ToolCallPart as a trace, and add one decision-model guardrail with a test. Sources: <a href="https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now/" target="_blank" rel="noopener">2.1 GA</a>, <a href="https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges/" target="_blank" rel="noopener">decision models</a>.</p>`},
  {id:"u-2026-11-k8s-agent", added:"2026-11-30", after:"m12", type:"ex", t:"Deploy your Python agent on Kubernetes with traces", h:4,
   why:"Kubernetes in 20% and Docker in 16% of French AI postings (Free-Work, 323 postings, 30 Nov 2026).",
   d:"Containerise the Python agent service, deploy it on a local Kubernetes cluster (minikube), and make its OpenTelemetry traces visible (one trace per agent run, with tool calls as spans). Commit the manifests and a screenshot of a trace."},
